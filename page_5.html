@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Contact | Tarte Café</title>
+<meta content="Tarte Caféへのお問い合わせはこちらから。ご質問やご不明な点など、お気軽にお問い合わせください。" name="description"/>
+<link href="css/style.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="header">
+<div class="container header-inner">
+<a aria-label="Tarte Café ホームへ" class="site-logo" href="index.html">Tarte Café</a>
+<nav aria-label="グローバルナビゲーション" class="nav"><ul class="nav-list"><li><a class="nav-link" href="index.html">Tarte Café</a></li><li><a class="nav-link" href="page_2.html">About</a></li><li><a class="nav-link" href="page_3.html">Menu</a></li><li><a class="nav-link" href="page_4.html">Access</a></li><li><a aria-current="page" class="nav-link" href="page_5.html">Contact</a></li></ul></nav>
+</div>
+</header>
+<main class="main main-content"><div class="container">
+<section class="page-hero">
+<div class="container">
+<h2 class="page-title">お問い合わせ</h2>
+</div>
+</section>
+<section class="contact-section">
+<div class="container contact-container">
+<div class="contact-left">
+<h3 class="section-title">お問い合わせ</h3>
+<p class="contact-text">
+          ご不明な点やご質問がございましたら、下記のフォームよりお気軽にお問い合わせください。<br/>
+          内容を確認のうえ、通常営業日2～3日以内にご返信させていただきます。<br/>
+<span class="notice-text">※土日祝日・年末年始・夏季休業などは、対応にお時間をいただく場合がございます。あらかじめご了承ください。</span>
+</p>
+<div class="info-card"><form action="https://s1323150.github.io/TarteCafe_site/contact.html" aria-label="お問い合わせフォーム" class="contact-form" method="get">
+<fieldset class="form-fieldset">
+<legend><span aria-hidden="true">✉</span> お問い合わせフォーム</legend>
+<label class="form-label" for="name">お名前 <span aria-label="必須" class="required">必須</span></label>
+<input autocomplete="name" class="form-input" id="name" name="name" placeholder="例）山田 花子" required="" type="text"/>
+<label class="form-label" for="email">メールアドレス <span aria-label="必須" class="required">必須</span></label>
+<input autocomplete="email" class="form-input" id="email" name="email" placeholder="例）hanako@example.com" required="" type="email"/>
+<label class="form-label" for="tel">電話番号 <span aria-label="任意" class="optional">任意</span></label>
+<input class="form-input" id="tel" name="tel" pattern="[\d\-]*" placeholder="例）03-1234-5678" type="tel"/>
+<label class="form-label" for="category">お問い合わせ項目 <span aria-label="必須" class="required">必須</span></label>
+<select class="form-select" id="category" name="category" required="">
+<option disabled="" selected="" value="">選択してください</option>
+<option value="menu">メニューについて</option>
+<option value="store">店舗について</option>
+<option value="reservation">ご予約について</option>
+<option value="allergy">アレルギーについて</option>
+<option value="other">その他</option>
+</select>
+<label class="form-label" for="message">お問い合わせ内容 <span aria-label="必須" class="required">必須</span></label>
+<textarea class="form-textarea" id="message" name="message" placeholder="お問い合わせ内容をご入力ください" required="" rows="5"></textarea>
+<div aria-live="polite" class="privacy-note" role="note">
+<span aria-hidden="true">🔒</span> 個人情報について<br/>
+              ご入力いただいた個人情報は、お問い合わせへの回答および対応のためにのみ使用いたします。
+            </div>
+<button aria-label="送信する" class="btn btn-primary" type="submit">
+<span aria-hidden="true">✉</span> 送信する
+            </button>
+</fieldset>
+</form></div>
+</div>
+<aside aria-label="よくあるご質問とお問い合わせ先" class="contact-right">
+<section class="faq-section">
+<h3 class="section-title">よくあるご質問</h3>
+<dl class="faq-list">
+<div class="faq-item">
+<dt><span class="faq-q">Q.</span> 予約はできますか？</dt>
+<dd><span class="faq-a">A.</span> 現在、席のご予約は承っておりません。ご来店いただいた順番にご案内しております。</dd>
+</div>
+<div class="faq-item">
+<dt><span class="faq-q">Q.</span> テイクアウトはできますか？</dt>
+<dd><span class="faq-a">A.</span> 一部の商品をテイクアウトでご利用いただけます。詳しくはスタッフまでお問い合わせください。</dd>
+</div>
+<div class="faq-item">
+<dt><span class="faq-q">Q.</span> アレルギー対応はできますか？</dt>
+<dd><span class="faq-a">A.</span> 原材料について確認いたしますので、ご注文前にスタッフまでお気軽にお尋ねください。</dd>
+</div>
+<div class="faq-item">
+<dt><span class="faq-q">Q.</span> 営業時間を教えてください。</dt>
+<dd><span class="faq-a">A.</span> 10:00～19:00です。毎週水曜日が定休日となります。</dd>
+</div>
+</dl>
+</section>
+<section class="info-section">
+<h3 class="section-title">お問い合わせ先</h3>
+<div class="info-card"><address class="contact-info">
+<p><strong>Tarte Café</strong></p>
+<p><span aria-hidden="true">📞</span> TEL：03-1234-5678</p>
+<p><span aria-hidden="true">⏰</span> 営業時間：10:00～19:00</p>
+<p><span aria-hidden="true">📅</span> 定休日：水曜日</p>
+</address></div>
+</section>
+</aside>
+</div>
+</section>
+<section class="access-section">
+<div class="container access-container">
+<div class="access-info info-card">
+<h3 class="section-title">アクセス</h3>
+<p><span aria-hidden="true">📍</span> 〒150-0001<br/>東京都渋谷区〇〇1-2-3</p>
+<p><span aria-hidden="true">🚉</span> 最寄り駅：渋谷駅<br/>ハチ公口より徒歩5分</p>
+<figure class="access-photo">
+<img alt="Tarte Caféの店内" height="270" src="assets/original_025_f8e9eb5306.png" width="480"/>
+</figure>
+</div>
+<div aria-label="Googleマップ" class="access-map info-card">
+<iframe allowfullscreen="" height="270" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.1234567890123!2d139.70000000000002!3d35.65800000000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188b0000000000%3A0x123456789abcdef0!2z44CSMTUwLTAwMDEg5p2x5Lqs6YO95paw5a6_5p2x5Yy65Yy65aSn5a2m77yS5LiB55uu77yR77yV4oiS77yR!5e0!3m2!1sja!2sjp!4v0000000000000" title="Tarte Caféの地図" width="480"></iframe>
+</div>
+</div>
+</section>
+</div></main>
+<footer class="footer">
+<div class="container footer-inner">
+<small>©Tart Cafe</small>
+</div>
+</footer>
+</body>
+</html>
